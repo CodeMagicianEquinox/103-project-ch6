@@ -18,3 +18,20 @@ fruitsSet.insert("Mango")
 
 // Dictionary -> assign new key-value
 fruitsDictionary["GREEN"] = "Mango"
+
+print ("--- ADD ---")
+print("Array:", fruitsArray)
+print("Set:", fruitsSet)
+print("Dictionary:", fruitsDictionary)
+
+
+// 3. REMOVE
+print("\n--- REMOVE ---")
+// Array -> remove by position
+fruitsArray.remove(at: 0)
+
+//Set -> remove element by name
+fruitsSet.remove("Watermelon")
+
+// Dictionary -> remove by key
+fruitsDictionary.removeValue(forKey: "Green")
