@@ -2,7 +2,7 @@
 //  ShoppingListView.swift
 //  103-project-ch6
 //
-//  Created by Codex on 3/7/26.
+//  Created by Timothy Terrance on 3/7/26.
 //
 
 import SwiftUI

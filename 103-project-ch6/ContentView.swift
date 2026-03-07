@@ -17,6 +17,9 @@ struct ContentView: View {
                 NavigationLink("Open Shopping List") {
                     ShoppingListView()
                 }
+                NavigationLink("Open GradeBook") {
+                    GradeBookView()
+                }
             }
             .navigationTitle("Chapter 6")
         }
