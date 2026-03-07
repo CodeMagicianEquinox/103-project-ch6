@@ -7,12 +7,34 @@
 
 import SwiftUI
 
-struct CharactersCounter: View {
+struct CharactersCounterView: View {
+    @State private var message: String = ""
+
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        VStack(spacing: 20) {
+            Text("Characters Counter")
+                .font(.largeTitle)
+                .foregroundColor(.blue)
+
+            TextField("Type a message...", text: $message)
+                .textFieldStyle(RoundedBorderTextFieldStyle())
+                .padding(.horizontal)
+
+            Text("You typed \(message.count) characters")
+                .font(.body)
+        }
+        .padding()
     }
 }
 
+#if swift(>=5.9)
 #Preview {
-    CharactersCounter()
+    CharactersCounterView()
 }
+#else
+struct CharactersCounterView_Previews: PreviewProvider {
+    static var previews: some View {
+        CharactersCounterView()
+    }
+}
+#endif
