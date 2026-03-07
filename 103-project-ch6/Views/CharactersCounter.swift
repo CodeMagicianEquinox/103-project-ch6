@@ -9,6 +9,7 @@ import SwiftUI
 
 struct CharactersCounterView: View {
     @State private var message: String = ""
+    @State private var isBlueText = true
 
     var body: some View {
         VStack(spacing: 20) {
@@ -22,6 +23,13 @@ struct CharactersCounterView: View {
 
             Text("You typed \(message.count) characters")
                 .font(.body)
+
+            VStack {
+                Toggle("Blue Text Mode", isOn: $isBlueText)
+                    .padding(.horizontal)
+                    .tint(.green)
+            
+            }
         }
         .padding()
     }
