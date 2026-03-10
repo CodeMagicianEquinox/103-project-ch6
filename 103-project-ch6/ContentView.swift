@@ -20,20 +20,17 @@ struct ContentView: View {
                 NavigationLink("Open GradeBook") {
                     GradeBookView()
                 }
+                NavigationLink("Open Professors Directory") {
+                    ProfessorsListView()
+                }
             }
             .navigationTitle("Chapter 6")
         }
     }
 }
 
-#if swift(>=5.9)
-#Preview {
-    ContentView()
-}
-#else
 struct ContentView_Previews: PreviewProvider {
     static var previews: some View {
         ContentView()
     }
 }
-#endif

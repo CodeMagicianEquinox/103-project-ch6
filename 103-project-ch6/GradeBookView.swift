@@ -130,13 +130,6 @@ private struct StudentRow: View {
     }
 }
 
-#if swift(>=5.9)
-#Preview {
-    NavigationStack {
-        GradeBookView()
-    }
-}
-#else
 struct GradeBookView_Previews: PreviewProvider {
     static var previews: some View {
         NavigationStack {
@@ -144,4 +137,3 @@ struct GradeBookView_Previews: PreviewProvider {
         }
     }
 }
-#endif

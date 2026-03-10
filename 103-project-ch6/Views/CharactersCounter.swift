@@ -38,8 +38,8 @@ struct CharactersCounterView: View {
     }
 }
 
-
-#Preview {
-    CharactersCounterView()
+struct CharactersCounterView_Previews: PreviewProvider {
+    static var previews: some View {
+        CharactersCounterView()
+    }
 }
-

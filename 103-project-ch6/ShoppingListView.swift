@@ -54,14 +54,8 @@ struct ShoppingListView: View {
     }
 }
 
-#if swift(>=5.9)
-#Preview {
-    ShoppingListView()
-}
-#else
 struct ShoppingListView_Previews: PreviewProvider {
     static var previews: some View {
         ShoppingListView()
     }
 }
-#endif
